@@ -1,0 +1,77 @@
+/* Nirbhar · Tailwind v4. Dev: npm run dev · Deploy: npm run build */
+@import "tailwindcss";
+@import "preline/variants.css";
+@source "../../*.html";
+@source "../../pages/*.html";
+@source "../js/main.js";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #0f3b30;
+  --color-sage: #14805e;
+  --color-mint: #daf4e5;
+  --color-cream: #fff5e6;
+  --color-sand: #ffe4c4;
+  --color-body: #47605a;
+  --color-line: #dfe8da;
+  --color-apricot: #ffa45c;
+  --color-pine: #0e6a50;
+  --color-peach: #ffd9c2;
+  --color-sun: #fff0c2;
+  --radius-box: 0.875rem; /* cards and images */
+  --radius-btn: 0.375rem; /* buttons */
+}
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  body { @apply bg-white font-sans leading-relaxed text-body antialiased; }
+  h1, h2, h3 { @apply text-ink; text-wrap: balance; }
+  img { @apply bg-mint; }
+  :focus-visible { outline: 3px solid var(--color-sage); outline-offset: 2px; }
+}
+@utility btn { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-btn px-6 py-3 text-sm font-semibold transition-colors; }
+@layer components {
+  .arrow { @apply grid size-11 cursor-pointer place-items-center rounded-btn bg-ink text-white hover:bg-sage disabled:opacity-35; }
+  .shell { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .section { @apply py-16 lg:py-24; }
+  .h1 { @apply text-4xl font-bold leading-[1.15] tracking-tight sm:text-5xl lg:text-[3.4rem]; }
+  .h2 { @apply text-3xl font-bold leading-tight tracking-tight sm:text-4xl; }
+  .h3 { @apply text-xl font-bold; }
+  .btn-main { @apply btn bg-sage text-white hover:bg-ink; }
+  .btn-line { @apply btn border border-ink/25 text-ink hover:border-ink hover:bg-white; }
+  .btn-warm { @apply btn bg-apricot text-ink hover:bg-sand; }
+  .btn-light { @apply btn bg-white text-ink hover:bg-sand; }
+  .link { @apply font-semibold text-sage underline underline-offset-4 hover:text-ink; }
+  .card { @apply rounded-box border border-line bg-white; }
+  .field { @apply w-full rounded-box border border-line bg-white px-4 py-3 text-ink focus:border-sage; }
+  .field[aria-invalid="true"] { @apply border-red-700; }
+  .nav-a { @apply relative block px-3 py-2 text-[15px] font-semibold text-ink hover:text-sage aria-[current=page]:text-sage; }
+  .nav-a::after { content: ""; @apply absolute inset-x-3 bottom-0 h-[3px] origin-left scale-x-0 rounded-full bg-apricot transition-transform duration-300; }
+  .nav-a:hover::after, .nav-a[aria-current="page"]::after { @apply scale-x-100; }
+  .chip { @apply cursor-pointer rounded-btn border border-line bg-white px-4 py-2 text-sm font-semibold text-ink hover:border-sage aria-pressed:border-sage aria-pressed:bg-sage aria-pressed:text-white; }
+  .choice { @apply flex cursor-pointer items-center gap-3 rounded-box border border-line bg-white p-4 text-ink has-checked:border-sage has-checked:bg-mint; }
+  .prose-a p { @apply mt-4 text-lg; }
+  .prose-a h2 { @apply mt-10 text-2xl font-bold; }
+}
+.orb { display: grid; place-items: center; width: 13rem; aspect-ratio: 1; border-radius: 50%; background: color-mix(in srgb, var(--color-sage) 14%, transparent); box-shadow: 0 0 0 1.5rem color-mix(in srgb, var(--color-sage) 8%, transparent), 0 0 0 3rem color-mix(in srgb, var(--color-sage) 5%, transparent); }
+.orb-core { display: grid; place-items: center; width: 9.5rem; aspect-ratio: 1; border-radius: 50%; background: linear-gradient(140deg, #ffd9c2, var(--color-apricot)); color: var(--color-ink); box-shadow: 0 1.5rem 3rem rgb(15 59 48 / 0.25); }
+.on-dark .orb { background: rgb(255 255 255 / 0.14); box-shadow: 0 0 0 1.5rem rgb(255 255 255 / 0.08), 0 0 0 3rem rgb(255 255 255 / 0.05); }
+.breath { transition: transform 4s ease-in-out; }
+.breath[data-phase="in"], .breath[data-phase="hold"] { transform: scale(1.18); }
+.breath[data-phase="out"] { transition-duration: 6s; transform: scale(1); }
+.pill { border-radius: var(--radius-btn); border: 1px solid var(--color-line); background: #fff; color: var(--color-ink); padding: 0.4rem 0.9rem; font-size: 0.875rem; font-weight: 600; transition: background-color 0.3s; }
+.on-dark .pill { border-color: rgb(255 255 255 / 0.25); background: rgb(255 255 255 / 0.1); color: #fff; }
+.pill[data-active], .on-dark .pill[data-active] { background: var(--color-apricot); border-color: var(--color-apricot); color: var(--color-ink); }
+.parallax { clip-path: inset(0); }
+.no-photo { object-fit: cover; }
+
+/* footer needs the extra top space only under the overlapping banner */
+body:not(:has(.cta)) footer { padding-top: 4rem; }
+
+.under-nav { margin-top: calc(-5.25rem - 2px); }
+.wordmark { font-size: 2rem; font-weight: 800; letter-spacing: -0.05em; line-height: 1; padding-top: 0.2rem; }
+.wm-i { position: relative; display: inline-block; }
+.wm-i::after { content: ""; position: absolute; left: 50%; top: -0.02em; width: 0.3em; aspect-ratio: 1; border-radius: 50%; background: var(--color-apricot); transform: translate(-30%, -35%); }
+.play-ring { position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--color-apricot); animation: ring 2s ease-out infinite; }
+@keyframes ring { to { transform: scale(1.6); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .play-ring { animation: none; opacity: 0; } }
+body:has(#video-modal[open]) { overflow: hidden; }

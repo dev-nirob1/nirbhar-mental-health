@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home | Nirbhar</title>
+    <meta name="description" content="Counselling and mental health support in Dhaka and online." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%2716%27 fill=%27%230e6a50%27/%3E%3Ccircle cx=%2716%27 cy=%2710%27 r=%275%27 fill=%27%23ffa45c%27/%3E%3Cpath d=%27M7 20q9 9 18 0%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%273%27 stroke-linecap=%27round%27/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.5.0/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/output.css" />
+  </head>
+  <body>
+    <a href="#main" class="sr-only focus:not-sr-only focus:block focus:p-3">Skip to main content</a>
+    <div class="bg-ink text-sm text-white/80 max-md:hidden">
+      <div class="shell flex h-10 items-center justify-between gap-4">
+        <p class="flex items-center gap-6">
+          <span class="flex items-center gap-2"
+            ><i data-lucide="clock" class="size-4 text-apricot shrink-0" aria-hidden="true"></i>Saturday to Thursday, 10:00–19:00</span
+          ><span class="flex items-center gap-2 max-lg:hidden"
+            ><i data-lucide="map-pin" class="size-4 text-apricot shrink-0" aria-hidden="true"></i>Road 7, Dhanmondi, Dhaka</span
+          >
+        </p>
+        <p class="flex items-center gap-6">
+          <a class="flex items-center gap-2 hover:text-white" href="pages/get-help.html"
+            ><i data-lucide="life-buoy" class="size-4 text-apricot shrink-0" aria-hidden="true"></i>Need help now?</a
+          ><a class="flex items-center gap-2 hover:text-white" href="mailto:hello@nirbhar.example"
+            ><i data-lucide="mail" class="size-4 text-apricot shrink-0" aria-hidden="true"></i>hello@nirbhar.example</a
+          >
+        </p>
+      </div>
+    </div>
+    <header class="sticky top-0 z-40 px-3 pt-3">
+      <div class="mx-auto max-w-7xl rounded-box border border-line bg-white shadow-lg shadow-ink/10">
+        <div class="flex h-[4.5rem] items-center justify-between gap-4 px-4 sm:px-6">
+          <a href="index.html" class="wordmark text-ink" aria-label="Nirbhar home"
+            ><span aria-hidden="true">n<span class="wm-i">ı</span>rbhar</span></a
+          >
+          <nav aria-label="Main" class="hidden lg:block">
+            <ul class="flex gap-2">
+              <li><a class="nav-a" href="index.html" aria-current="page">Home</a></li>
+              <li><a class="nav-a" href="pages/about.html">About</a></li>
+              <li><a class="nav-a" href="pages/services.html">Services</a></li>
+              <li><a class="nav-a" href="pages/therapists.html">Therapists</a></li>
+              <li><a class="nav-a" href="pages/resources.html">Blog</a></li>
+              <li><a class="nav-a" href="pages/contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <div class="flex items-center gap-4">
+            <a href="tel:+8800000000000" class="flex items-center gap-3 border-e border-line pe-4 max-xl:hidden"
+              ><span class="grid size-10 place-items-center rounded-full bg-sand text-ink"
+                ><i data-lucide="phone" class="size-4 shrink-0" aria-hidden="true"></i></span
+              ><span class="leading-tight"
+                ><span class="block text-xs">Call us</span><span class="block text-sm font-bold text-ink">+880 0000-000000</span></span
+              ></a
+            ><a href="pages/book.html" class="btn-main max-sm:hidden">Book a session</a
+            ><button
+              type="button"
+              class="hs-collapse-toggle grid size-11 cursor-pointer place-items-center rounded-btn border border-line text-ink lg:hidden"
+              aria-expanded="false"
+              aria-controls="mnav"
+              data-hs-collapse="#mnav"
+              aria-label="Menu"
+            >
+              <i data-lucide="menu" class="size-5 shrink-0" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+        <nav id="mnav" aria-label="Mobile" class="hs-collapse hidden w-full overflow-hidden transition-[height] duration-300 lg:hidden">
+          <ul class="space-y-1 border-t border-line p-4">
+            <li><a class="nav-a" href="index.html" aria-current="page">Home</a></li>
+            <li><a class="nav-a" href="pages/about.html">About</a></li>
+            <li><a class="nav-a" href="pages/services.html">Services</a></li>
+            <li><a class="nav-a" href="pages/therapists.html">Therapists</a></li>
+            <li><a class="nav-a" href="pages/resources.html">Blog</a></li>
+            <li><a class="nav-a" href="pages/contact.html">Contact</a></li>
+            <li><a class="btn-main mt-2 w-full" href="pages/book.html">Book a session</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="under-nav relative overflow-hidden bg-pine pt-36 pb-32 text-white/85 lg:pt-40">
+        <svg
+          class="pointer-events-none absolute -start-24 -top-24 size-[34rem] text-apricot/35"
+          viewBox="0 0 200 200"
+          fill="none"
+          stroke="currentColor"
+          aria-hidden="true"
+        >
+          <circle cx="100" cy="100" r="30" />
+          <circle cx="100" cy="100" r="45" />
+          <circle cx="100" cy="100" r="60" />
+          <circle cx="100" cy="100" r="75" />
+          <circle cx="100" cy="100" r="90" />
+        </svg>
+        <div class="shell relative grid items-center gap-14 lg:grid-cols-[1.05fr_1fr]">
+          <div data-aos="fade-up">
+            <h1 class="h1 !text-white lg:text-6xl">A calmer mind starts with one conversation.</h1>
+            <p class="mt-6 max-w-lg text-lg">Private counselling for adults, teenagers, couples and families, in Dhanmondi or online.</p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="pages/book.html" class="btn-warm"
+                >Book a session <i data-lucide="arrow-right" class="size-4 shrink-0" aria-hidden="true"></i></a
+              ><a href="pages/services.html" class="btn border border-white/45 text-white hover:bg-white/10">Explore services</a>
+            </div>
+            <ul class="mt-9 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-white">
+              <li class="flex items-center gap-2">
+                <i data-lucide="circle-check" class="size-4 text-apricot shrink-0" aria-hidden="true"></i>Confidential
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="circle-check" class="size-4 text-apricot shrink-0" aria-hidden="true"></i>Bangla or English
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="circle-check" class="size-4 text-apricot shrink-0" aria-hidden="true"></i>Clear fees
+              </li>
+            </ul>
+          </div>
+          <div class="relative pt-5 pe-5 pb-10 ps-6 sm:pt-8 sm:pe-8 sm:ps-12">
+            <span class="absolute end-0 top-0 h-3/4 w-3/4 rounded-box bg-apricot"></span
+            ><img
+              data-photo
+              src="https://images.pexels.com/photos/14797769/pexels-photo-14797769.jpeg?auto=compress&cs=tinysrgb&w=900"
+              alt="A therapist and client in a counselling session"
+              class="object-cover relative aspect-[4/5] w-full rounded-box"
+            />
+            <div class="absolute start-2 bottom-0 w-56 rounded-box bg-ink p-4 text-white shadow-xl shadow-ink/25">
+              <img
+                data-photo
+                src="https://images.pexels.com/photos/39030275/pexels-photo-39030275.jpeg?auto=compress&cs=tinysrgb&w=400"
+                alt=""
+                class="object-cover aspect-[16/10] w-full rounded-box"
+              />
+              <p class="mt-3 font-bold">Need a quiet minute?</p>
+              <a href="pages/calm-tools.html" class="text-sm text-apricot underline underline-offset-4">Try slow breathing</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="relative z-10 -mt-16">
+        <div class="shell">
+          <ul class="grid gap-4 rounded-box bg-white p-4 shadow-2xl shadow-ink/10 md:grid-cols-3">
+            <li>
+              <a href="pages/book.html" class="group flex items-center gap-4 rounded-box p-5 bg-mint"
+                ><span class="grid size-12 shrink-0 place-items-center rounded-box bg-white text-sage"
+                  ><i data-lucide="calendar-check" class="size-6 shrink-0" aria-hidden="true"></i></span
+                ><span class="grow"
+                  ><span class="block font-bold text-ink">Book a session</span><span class="block text-sm">Three short steps</span></span
+                ><i data-lucide="arrow-right" class="size-5 text-ink transition group-hover:translate-x-1 shrink-0" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a href="pages/therapists.html" class="group flex items-center gap-4 rounded-box p-5 bg-sand"
+                ><span class="grid size-12 shrink-0 place-items-center rounded-box bg-white text-sage"
+                  ><i data-lucide="users-round" class="size-6 shrink-0" aria-hidden="true"></i></span
+                ><span class="grow"
+                  ><span class="block font-bold text-ink">Find a therapist</span
+                  ><span class="block text-sm">Read profiles and choose</span></span
+                ><i data-lucide="arrow-right" class="size-5 text-ink transition group-hover:translate-x-1 shrink-0" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a href="pages/get-help.html" class="group flex items-center gap-4 rounded-box p-5 bg-peach"
+                ><span class="grid size-12 shrink-0 place-items-center rounded-box bg-white text-sage"
+                  ><i data-lucide="life-buoy" class="size-6 shrink-0" aria-hidden="true"></i></span
+                ><span class="grow"
+                  ><span class="block font-bold text-ink">Need help now?</span><span class="block text-sm">Numbers you can call</span></span
+                ><i data-lucide="arrow-right" class="size-5 text-ink transition group-hover:translate-x-1 shrink-0" aria-hidden="true"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="shell grid items-center gap-14 lg:grid-cols-2">
+          <div class="grid grid-cols-2 gap-4" data-aos="fade-up">
+            <img
+              data-photo
+              src="https://images.pexels.com/photos/23496505/pexels-photo-23496505.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="Two people talking"
+              loading="lazy"
+              class="object-cover row-span-2 h-full w-full rounded-box"
+            /><img
+              data-photo
+              src="https://images.pexels.com/photos/5711170/pexels-photo-5711170.jpeg?auto=compress&cs=tinysrgb&w=500"
+              alt="A small support group"
+              loading="lazy"
+              class="object-cover aspect-square w-full rounded-box"
+            />
+            <div class="flex flex-col justify-end rounded-box bg-ink p-6 text-white">
+              <i data-lucide="quote" class="size-8 text-apricot shrink-0" aria-hidden="true"></i>
+              <p class="mt-4 text-lg font-semibold leading-snug">You decide what to share, and when.</p>
+            </div>
+          </div>
+          <div data-aos="fade-up">
+            <h2 class="h2">A thoughtful space for better well-being</h2>
+            <p class="mt-4">Therapy here is a working conversation. Nobody will judge you or rush you.</p>
+            <ul class="mt-7 space-y-5">
+              <li class="flex gap-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-box bg-mint text-sage"
+                  ><i data-lucide="message-circle-heart" class="size-6 shrink-0" aria-hidden="true"></i></span
+                ><span
+                  ><span class="block font-bold text-ink">Listening first</span
+                  ><span class="block text-sm">We start with what matters to you today.</span></span
+                >
+              </li>
+              <li class="flex gap-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-box bg-mint text-sage"
+                  ><i data-lucide="route" class="size-6 shrink-0" aria-hidden="true"></i></span
+                ><span
+                  ><span class="block font-bold text-ink">A plan you understand</span
+                  ><span class="block text-sm">Goals in plain words, reviewed together.</span></span
+                >
+              </li>
+              <li class="flex gap-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-box bg-mint text-sage"
+                  ><i data-lucide="stethoscope" class="size-6 shrink-0" aria-hidden="true"></i></span
+                ><span
+                  ><span class="block font-bold text-ink">Honest referrals</span
+                  ><span class="block text-sm">If medicine may help, we point you to a psychiatrist.</span></span
+                >
+              </li>
+            </ul>
+            <a href="pages/about.html" class="btn-main mt-8">More about us</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="px-3 pt-16">
+        <div class="rounded-box bg-cream py-16 lg:py-24">
+          <div class="shell">
+            <div class="mx-auto mb-12 max-w-2xl text-center" data-aos="fade-up">
+              <h2 class="h2">Care that meets you where you are</h2>
+              <p class="mt-4">Support for one person, a couple, a family or a group.</p>
+            </div>
+            <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <a
+                href="pages/service-individual.html"
+                class="group relative isolate flex min-h-[24rem] flex-col justify-end overflow-hidden rounded-box bg-ink"
+                data-aos="fade-up"
+                ><img
+                  data-photo
+                  src="https://images.pexels.com/photos/14797769/pexels-photo-14797769.jpeg?auto=compress&cs=tinysrgb&w=700"
+                  alt=""
+                  loading="lazy"
+                  class="object-cover absolute inset-0 -z-10 h-full w-full transition duration-700 group-hover:scale-105" /><span
+                  class="absolute inset-0 -z-10 bg-linear-to-t from-ink via-ink/55 to-transparent"
+                ></span
+                ><span class="absolute start-4 top-4 grid size-12 place-items-center rounded-box bg-apricot text-ink"
+                  ><i data-lucide="user-round" class="size-6 shrink-0" aria-hidden="true"></i></span
+                ><span class="block p-6 text-white"
+                  ><span class="block text-xl font-bold">Individual therapy</span
+                  ><span class="mt-2 block text-sm text-white/80">One to one sessions for anxiety, low mood, stress and grief.</span
+                  ><span class="mt-4 flex items-center justify-between border-t border-white/25 pt-4 text-sm font-semibold"
+                    ><span>50 min · ৳2,000</span
+                    ><span class="grid size-9 place-items-center rounded-box bg-apricot text-ink transition group-hover:rotate-45"
+                      ><i data-lucide="arrow-up-right" class="size-4 shrink-0" aria-hidden="true"></i></span></span></span></a
+              ><a
+                href="pages/service-couples.html"
+                class="group relative isolate flex min-h-[24rem] flex-col justify-end overflow-hidden rounded-box bg-ink"
+                data-aos="fade-up"
+                ><img
+                  data-photo
+                  src="https://images.pexels.com/photos/9065249/pexels-photo-9065249.jpeg?auto=compress&cs=tinysrgb&w=700"
+                  alt=""
+                  loading="lazy"
+                  class="object-cover absolute inset-0 -z-10 h-full w-full transition duration-700 group-hover:scale-105" /><span
+                  class="absolute inset-0 -z-10 bg-linear-to-t from-ink via-ink/55 to-transparent"
+                ></span
+                ><span class="absolute start-4 top-4 grid size-12 place-items-center rounded-box bg-apricot text-ink"
+                  ><i data-lucide="users-round" class="size-6 shrink-0" aria-hidden="true"></i></span
+                ><span class="block p-6 text-white"
+                  ><span class="block text-xl font-bold">Couples counselling</span
+                  ><span class="mt-2 block text-sm text-white/80">A fair space to talk when the same argument keeps returning.</span
+                  ><span class="mt-4 flex items-center justify-between border-t border-white/25 pt-4 text-sm font-semibold"
+                    ><span>75 min · ৳3,000</span
+                    ><span class="grid size-9 place-items-center rounded-box bg-apricot text-ink transition group-hover:rotate-45"
+                      ><i data-lucide="arrow-up-right" class="size-4 shrink-0" aria-hidden="true"></i></span></span></span></a
+              ><a
+                href="pages/service-family.html"
+                class="group relative isolate flex min-h-[24rem] flex-col justify-end overflow-hidden rounded-box bg-ink"
+                data-aos="fade-up"
+                ><img
+                  data-photo
+                  src="https://images.pexels.com/photos/23496505/pexels-photo-23496505.jpeg?auto=compress&cs=tinysrgb&w=700"
+                  alt=""
+                  loading="lazy"
+                  class="object-cover absolute inset-0 -z-10 h-full w-full transition duration-700 group-hover:scale-105" /><span
+                  class="absolute inset-0 -z-10 bg-linear-to-t from-ink via-ink/55 to-transparent"
+                ></span
+                ><span class="absolute start-4 top-4 grid size-12 place-items-center rounded-box bg-apricot text-ink"
+                  ><i data-lucide="house-heart" class="size-6 shrink-0" aria-hidden="true"></i></span
+                ><span class="block p-6 text-white"
+                  ><span class="block text-xl font-bold">Family therapy</span
+                  ><span class="mt-2 block text-sm text-white/80">Help for households where talking has become hard.</span
+                  ><span class="mt-4 flex items-center justify-between border-t border-white/25 pt-4 text-sm font-semibold"
+                    ><span>75 min · ৳3,200</span
+                    ><span class="grid size-9 place-items-center rounded-box bg-apricot text-ink transition group-hover:rotate-45"
+                      ><i data-lucide="arrow-up-right" class="size-4 shrink-0" aria-hidden="true"></i></span></span></span></a
+              ><a
+                href="pages/service-teen.html"
+                class="group relative isolate flex min-h-[24rem] flex-col justify-end overflow-hidden rounded-box bg-ink"
+                data-aos="fade-up"
+                ><img
+                  data-photo
+                  src="https://images.pexels.com/photos/29475793/pexels-photo-29475793.jpeg?auto=compress&cs=tinysrgb&w=700"
+                  alt=""
+                  loading="lazy"
+                  class="object-cover absolute inset-0 -z-10 h-full w-full transition duration-700 group-hover:scale-105" /><span
+                  class="absolute inset-0 -z-10 bg-linear-to-t from-ink via-ink/55 to-transparent"
+                ></span
+                ><span class="absolute start-4 top-4 grid size-12 place-items-center rounded-box bg-apricot text-ink"
+                  ><i data-lucide="sprout" class="size-6 shrink-0" aria-hidden="true"></i></span
+                ><span class="block p-6 text-white"
+                  ><span class="block text-xl font-bold">Teen counselling</span
+                  ><span class="mt-2 block text-sm text-white/80">For ages 13 to 17, with a parent or guardian’s consent.</span
+                  ><span class="mt-4 flex items-center justify-between border-t border-white/25 pt-4 text-sm font-semibold"
+                    ><span>45 min · ৳1,800</span
+                    ><span class="grid size-9 place-items-center rounded-box bg-apricot text-ink transition group-hover:rotate-45"
+                      ><i data-lucide="arrow-up-right" class="size-4 shrink-0" aria-hidden="true"></i></span></span></span></a
+              ><a
+                href="pages/service-workplace.html"
+                class="group relative isolate flex min-h-[24rem] flex-col justify-end overflow-hidden rounded-box bg-ink"
+                data-aos="fade-up"
+                ><img
+                  data-photo
+                  src="https://images.pexels.com/photos/5710923/pexels-photo-5710923.jpeg?auto=compress&cs=tinysrgb&w=700"
+                  alt=""
+                  loading="lazy"
+                  class="object-cover absolute inset-0 -z-10 h-full w-full transition duration-700 group-hover:scale-105" /><span
+                  class="absolute inset-0 -z-10 bg-linear-to-t from-ink via-ink/55 to-transparent"
+                ></span
+                ><span class="absolute start-4 top-4 grid size-12 place-items-center rounded-box bg-apricot text-ink"
+                  ><i data-lucide="briefcase-business" class="size-6 shrink-0" aria-hidden="true"></i></span
+                ><span class="block p-6 text-white"
+                  ><span class="block text-xl font-bold">Workplace wellbeing</span
+                  ><span class="mt-2 block text-sm text-white/80">Talks, training and confidential sessions for teams.</span
+                  ><span class="mt-4 flex items-center justify-between border-t border-white/25 pt-4 text-sm font-semibold"
+                    ><span>90 min · ৳15,000</span
+                    ><span class="grid size-9 place-items-center rounded-box bg-apricot text-ink transition group-hover:rotate-45"
+                      ><i data-lucide="arrow-up-right" class="size-4 shrink-0" aria-hidden="true"></i></span></span></span></a
+              ><a
+                href="pages/service-group.html"
+                class="group relative isolate flex min-h-[24rem] flex-col justify-end overflow-hidden rounded-box bg-ink"
+                data-aos="fade-up"
+                ><img
+                  data-photo
+                  src="https://images.pexels.com/photos/5711170/pexels-photo-5711170.jpeg?auto=compress&cs=tinysrgb&w=700"
+                  alt=""
+                  loading="lazy"
+                  class="object-cover absolute inset-0 -z-10 h-full w-full transition duration-700 group-hover:scale-105" /><span
+                  class="absolute inset-0 -z-10 bg-linear-to-t from-ink via-ink/55 to-transparent"
+                ></span
+                ><span class="absolute start-4 top-4 grid size-12 place-items-center rounded-box bg-apricot text-ink"
+                  ><i data-lucide="messages-square" class="size-6 shrink-0" aria-hidden="true"></i></span
+                ><span class="block p-6 text-white"
+                  ><span class="block text-xl font-bold">Support groups</span
+                  ><span class="mt-2 block text-sm text-white/80">Small facilitated circles with people who understand.</span
+                  ><span class="mt-4 flex items-center justify-between border-t border-white/25 pt-4 text-sm font-semibold"
+                    ><span>90 min · ৳600</span
+                    ><span class="grid size-9 place-items-center rounded-box bg-apricot text-ink transition group-hover:rotate-45"
+                      ><i data-lucide="arrow-up-right" class="size-4 shrink-0" aria-hidden="true"></i></span></span></span
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="shell">
+          <div class="mx-auto mb-12 max-w-2xl text-center" data-aos="fade-up">
+            <h2 class="h2">A gentle approach to your well-being</h2>
+            <p class="mt-4">Four things shape every session.</p>
+          </div>
+          <div class="grid items-center gap-5 lg:grid-cols-[1fr_1.1fr_1fr] lg:gap-10">
+            <div class="space-y-5">
+              <div class="rounded-box p-6 bg-mint" data-aos="fade-up">
+                <span class="grid size-12 place-items-center rounded-box bg-white text-sage shadow-md shadow-ink/10"
+                  ><i data-lucide="user-round" class="size-6 shrink-0" aria-hidden="true"></i
+                ></span>
+                <h3 class="mt-4 text-lg font-bold">Personal care</h3>
+                <p class="mt-2 text-sm">Sessions are shaped around your needs and goals.</p>
+              </div>
+              <div class="rounded-box p-6 bg-sand" data-aos="fade-up">
+                <span class="grid size-12 place-items-center rounded-box bg-white text-sage shadow-md shadow-ink/10"
+                  ><i data-lucide="heart-handshake" class="size-6 shrink-0" aria-hidden="true"></i
+                ></span>
+                <h3 class="mt-4 text-lg font-bold">Kind therapists</h3>
+                <p class="mt-2 text-sm">Listening without judgement, at your pace.</p>
+              </div>
+            </div>
+            <div class="relative max-lg:order-first" data-aos="zoom-in">
+              <span class="absolute -inset-3 rounded-box border-2 border-dashed border-apricot"></span
+              ><img
+                data-photo
+                src="https://images.pexels.com/photos/29475793/pexels-photo-29475793.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="A young woman sitting calmly"
+                loading="lazy"
+                class="object-cover relative aspect-[3/4] w-full rounded-box"
+              /><a href="pages/book.html" class="btn-light absolute bottom-5 start-1/2 -translate-x-1/2 whitespace-nowrap shadow-lg"
+                >Get started</a
+              >
+            </div>
+            <div class="space-y-5">
+              <div class="rounded-box p-6 bg-peach" data-aos="fade-up">
+                <span class="grid size-12 place-items-center rounded-box bg-white text-sage shadow-md shadow-ink/10"
+                  ><i data-lucide="lock-keyhole" class="size-6 shrink-0" aria-hidden="true"></i
+                ></span>
+                <h3 class="mt-4 text-lg font-bold">Safe and private</h3>
+                <p class="mt-2 text-sm">Clear rules about what stays between us.</p>
+              </div>
+              <div class="rounded-box p-6 bg-sun" data-aos="fade-up">
+                <span class="grid size-12 place-items-center rounded-box bg-white text-sage shadow-md shadow-ink/10"
+                  ><i data-lucide="sprout" class="size-6 shrink-0" aria-hidden="true"></i
+                ></span>
+                <h3 class="mt-4 text-lg font-bold">Lasting growth</h3>
+                <p class="mt-2 text-sm">Practical tools you can keep using.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="parallax relative isolate">
+        <div class="fixed inset-0 -z-10">
+          <img
+            data-photo
+            src="https://images.pexels.com/photos/6968443/pexels-photo-6968443.jpeg?auto=compress&cs=tinysrgb&w=1800"
+            alt=""
+            loading="lazy"
+            class="object-cover h-full w-full"
+          /><span class="absolute inset-0 bg-linear-to-br from-ink/90 via-pine/75 to-ink/85"></span>
+        </div>
+        <div class="shell grid items-center gap-12 py-24 lg:grid-cols-2 lg:py-32">
+          <div class="text-white" data-aos="fade-up">
+            <h2 class="h2 !text-white lg:text-5xl">Pause and breathe</h2>
+            <p class="mt-5 max-w-md text-lg text-white/85">
+              Follow the circle for a few rounds. Stop whenever you like, and breathe normally if you feel dizzy.
+            </p>
+            <a href="pages/calm-tools.html" class="btn-light mt-8">More calm tools</a>
+          </div>
+          <div class="flex flex-col items-center gap-8 on-dark">
+            <div class="grid h-80 w-full place-items-center">
+              <div id="breath" class="breath orb">
+                <span class="orb-core"><span id="breath-word" class="text-xl font-bold" aria-live="polite">Ready</span></span>
+              </div>
+            </div>
+            <ul class="flex flex-wrap justify-center gap-2">
+              <li class="pill" data-pill="in">Inhale <span class="opacity-70">4s</span></li>
+              <li class="pill" data-pill="hold">Hold <span class="opacity-70">4s</span></li>
+              <li class="pill" data-pill="out">Exhale <span class="opacity-70">6s</span></li>
+            </ul>
+            <button id="breath-btn" type="button" class="btn-warm">Start breathing</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="shell">
+          <div class="mx-auto mb-12 max-w-2xl text-center" data-aos="fade-up">
+            <h2 class="h2">Care from people who listen</h2>
+            <p class="mt-4">Read about each therapist and choose who feels right.</p>
+          </div>
+          <div class="group/team relative">
+            <div class="swiper team-swiper !pb-2">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <article class="t-card pb-6" data-tags="anxiety mood">
+                    <a href="pages/therapist-nusrat.html" class="group block"
+                      ><img
+                        data-photo
+                        src="https://images.pexels.com/photos/7580948/pexels-photo-7580948.jpeg?auto=compress&cs=tinysrgb&w=600"
+                        alt="Nusrat Karim"
+                        loading="lazy"
+                        class="object-cover aspect-[4/5] w-full rounded-box"
+                      /><span
+                        class="relative mx-3 -mt-14 block rounded-box border border-line bg-white p-4 shadow-xl shadow-ink/10 transition group-hover:-translate-y-2"
+                        ><span class="block text-lg font-bold text-ink">Nusrat Karim</span
+                        ><span class="block text-sm">Clinical psychologist</span
+                        ><span class="mt-3 flex flex-wrap gap-1.5"
+                          ><span class="rounded-box bg-mint px-2.5 py-1 text-xs font-semibold text-ink">Anxiety</span
+                          ><span class="rounded-box bg-mint px-2.5 py-1 text-xs font-semibold text-ink">Low mood</span></span
+                        ></span
+                      ></a
+                    >
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="t-card pb-6" data-tags="relationships stress">
+                    <a href="pages/therapist-tanvir.html" class="group block"
+                      ><img
+                        data-photo
+                        src="https://images.pexels.com/photos/16361823/pexels-photo-16361823.jpeg?auto=compress&cs=tinysrgb&w=600"
+                        alt="Tanvir Hasan"
+                        loading="lazy"
+                        class="object-cover aspect-[4/5] w-full rounded-box"
+                      /><span
+                        class="relative mx-3 -mt-14 block rounded-box border border-line bg-white p-4 shadow-xl shadow-ink/10 transition group-hover:-translate-y-2"
+                        ><span class="block text-lg font-bold text-ink">Tanvir Hasan</span
+                        ><span class="block text-sm">Counselling psychologist</span
+                        ><span class="mt-3 flex flex-wrap gap-1.5"
+                          ><span class="rounded-box bg-mint px-2.5 py-1 text-xs font-semibold text-ink">Couples</span
+                          ><span class="rounded-box bg-mint px-2.5 py-1 text-xs font-semibold text-ink">Work stress</span></span
+                        ></span
+                      ></a
+                    >
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="t-card pb-6" data-tags="relationships young">
+                    <a href="pages/therapist-sharmin.html" class="group block"
+                      ><img
+                        data-photo
+                        src="https://images.pexels.com/photos/17595473/pexels-photo-17595473.jpeg?auto=compress&cs=tinysrgb&w=600"
+                        alt="Sharmin Akter"
+                        loading="lazy"
+                        class="object-cover aspect-[4/5] w-full rounded-box"
+                      /><span
+                        class="relative mx-3 -mt-14 block rounded-box border border-line bg-white p-4 shadow-xl shadow-ink/10 transition group-hover:-translate-y-2"
+                        ><span class="block text-lg font-bold text-ink">Sharmin Akter</span
+                        ><span class="block text-sm">Family therapist</span
+                        ><span class="mt-3 flex flex-wrap gap-1.5"
+                          ><span class="rounded-box bg-mint px-2.5 py-1 text-xs font-semibold text-ink">Family</span
+                          ><span class="rounded-box bg-mint px-2.5 py-1 text-xs font-semibold text-ink">Parenting</span></span
+                        ></span
+                      ></a
+                    >
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="t-card pb-6" data-tags="stress young">
+                    <a href="pages/therapist-farhan.html" class="group block"
+                      ><img
+                        data-photo
+                        src="https://images.pexels.com/photos/33261958/pexels-photo-33261958.jpeg?auto=compress&cs=tinysrgb&w=600"
+                        alt="Farhan Ahmed"
+                        loading="lazy"
+                        class="object-cover aspect-[4/5] w-full rounded-box"
+                      /><span
+                        class="relative mx-3 -mt-14 block rounded-box border border-line bg-white p-4 shadow-xl shadow-ink/10 transition group-hover:-translate-y-2"
+                        ><span class="block text-lg font-bold text-ink">Farhan Ahmed</span><span class="block text-sm">Counsellor</span
+                        ><span class="mt-3 flex flex-wrap gap-1.5"
+                          ><span class="rounded-box bg-mint px-2.5 py-1 text-xs font-semibold text-ink">Exam pressure</span
+                          ><span class="rounded-box bg-mint px-2.5 py-1 text-xs font-semibold text-ink">Confidence</span></span
+                        ></span
+                      ></a
+                    >
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="t-card pb-6" data-tags="young anxiety">
+                    <a href="pages/therapist-mitu.html" class="group block"
+                      ><img
+                        data-photo
+                        src="https://images.pexels.com/photos/18165008/pexels-photo-18165008.jpeg?auto=compress&cs=tinysrgb&w=600"
+                        alt="Mitu Rahman"
+                        loading="lazy"
+                        class="object-cover aspect-[4/5] w-full rounded-box"
+                      /><span
+                        class="relative mx-3 -mt-14 block rounded-box border border-line bg-white p-4 shadow-xl shadow-ink/10 transition group-hover:-translate-y-2"
+                        ><span class="block text-lg font-bold text-ink">Mitu Rahman</span
+                        ><span class="block text-sm">Child and teen counsellor</span
+                        ><span class="mt-3 flex flex-wrap gap-1.5"
+                          ><span class="rounded-box bg-mint px-2.5 py-1 text-xs font-semibold text-ink">Teens</span
+                          ><span class="rounded-box bg-mint px-2.5 py-1 text-xs font-semibold text-ink">Bullying</span></span
+                        ></span
+                      ></a
+                    >
+                  </article>
+                </div>
+              </div>
+            </div>
+            <button
+              type="button"
+              class="team-prev arrow absolute top-[34%] z-10 opacity-0 shadow-xl group-hover/team:opacity-100 focus-visible:opacity-100 [@media(hover:none)]:opacity-100 start-2 lg:-start-5"
+              aria-label="Previous therapist"
+            >
+              <i data-lucide="arrow-left" class="size-5 shrink-0" aria-hidden="true"></i></button
+            ><button
+              type="button"
+              class="team-next arrow absolute top-[34%] z-10 opacity-0 shadow-xl group-hover/team:opacity-100 focus-visible:opacity-100 [@media(hover:none)]:opacity-100 end-2 lg:-end-5"
+              aria-label="Next therapist"
+            >
+              <i data-lucide="arrow-right" class="size-5 shrink-0" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section bg-sun">
+        <div class="shell">
+          <div class="mx-auto mb-12 max-w-2xl text-center" data-aos="fade-up">
+            <h2 class="h2">Your journey, one step at a time</h2>
+            <p class="mt-4">No long paperwork and no pressure.</p>
+          </div>
+          <ol
+            class="relative grid gap-10 md:grid-cols-3 md:before:absolute md:before:inset-x-[16%] md:before:top-24 md:before:border-t-2 md:before:border-dashed md:before:border-sage/40"
+          >
+            <li class="relative text-center" data-aos="fade-up" data-aos-delay="0">
+              <span class="relative mx-auto block w-48"
+                ><img
+                  data-photo
+                  src="https://images.pexels.com/photos/39030275/pexels-photo-39030275.jpeg?auto=compress&cs=tinysrgb&w=400"
+                  alt=""
+                  loading="lazy"
+                  class="object-cover size-48 rounded-box border-8 border-white shadow-lg shadow-ink/10"
+                /><span
+                  class="absolute -bottom-4 start-1/2 grid size-11 -translate-x-1/2 place-items-center rounded-box bg-ink font-bold text-white"
+                  >1</span
+                ></span
+              >
+              <h3 class="h3 mt-9">Tell us what you need</h3>
+              <p class="mx-auto mt-2 max-w-xs text-sm">
+                Fill in the short booking form or call us. Share only what you are comfortable with.
+              </p>
+            </li>
+            <li class="relative text-center" data-aos="fade-up" data-aos-delay="120">
+              <span class="relative mx-auto block w-48"
+                ><img
+                  data-photo
+                  src="https://images.pexels.com/photos/23496505/pexels-photo-23496505.jpeg?auto=compress&cs=tinysrgb&w=400"
+                  alt=""
+                  loading="lazy"
+                  class="object-cover size-48 rounded-box border-8 border-white shadow-lg shadow-ink/10"
+                /><span
+                  class="absolute -bottom-4 start-1/2 grid size-11 -translate-x-1/2 place-items-center rounded-box bg-ink font-bold text-white"
+                  >2</span
+                ></span
+              >
+              <h3 class="h3 mt-9">Meet your therapist</h3>
+              <p class="mx-auto mt-2 max-w-xs text-sm">
+                The first session is for getting to know each other and agreeing on what matters to you.
+              </p>
+            </li>
+            <li class="relative text-center" data-aos="fade-up" data-aos-delay="240">
+              <span class="relative mx-auto block w-48"
+                ><img
+                  data-photo
+                  src="https://images.pexels.com/photos/29475793/pexels-photo-29475793.jpeg?auto=compress&cs=tinysrgb&w=400"
+                  alt=""
+                  loading="lazy"
+                  class="object-cover size-48 rounded-box border-8 border-white shadow-lg shadow-ink/10"
+                /><span
+                  class="absolute -bottom-4 start-1/2 grid size-11 -translate-x-1/2 place-items-center rounded-box bg-ink font-bold text-white"
+                  >3</span
+                ></span
+              >
+              <h3 class="h3 mt-9">Make a plan together</h3>
+              <p class="mx-auto mt-2 max-w-xs text-sm">You decide how often to meet. We check now and then whether it is helping.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="shell">
+          <div class="grid overflow-hidden rounded-box shadow-2xl shadow-ink/10 lg:grid-cols-[1fr_1.2fr]">
+            <div class="relative isolate flex min-h-80 flex-col justify-end bg-ink p-8 text-white sm:p-10">
+              <img
+                data-photo
+                src="https://images.pexels.com/photos/9065249/pexels-photo-9065249.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt=""
+                loading="lazy"
+                class="object-cover absolute inset-0 -z-10 h-full w-full opacity-35"
+              />
+              <h2 class="h2 !text-white">Your first step starts here</h2>
+              <p class="mt-3 text-white/80">Choose the support and a day. We will take you to the booking form.</p>
+            </div>
+            <form action="pages/book.html" method="get" class="grid content-center gap-4 bg-white p-8 sm:grid-cols-2 sm:p-10">
+              <label class="text-sm font-semibold text-ink sm:col-span-2"
+                >Type of support<select name="service" class="field mt-2 font-normal">
+                  <option value="individual">Individual therapy</option>
+                  <option value="couples">Couples counselling</option>
+                  <option value="family">Family therapy</option>
+                  <option value="teen">Teen counselling</option>
+                  <option value="group">Support groups</option>
+                </select></label
+              ><label class="text-sm font-semibold text-ink"
+                >Meet by<select name="mode" class="field mt-2 font-normal">
+                  <option value="visit">Visit in Dhanmondi</option>
+                  <option value="video">Video call</option>
+                </select></label
+              ><label class="text-sm font-semibold text-ink"
+                >Preferred day<input type="date" name="date" class="field mt-2 font-normal" /></label
+              ><button class="btn-main sm:col-span-2">
+                Continue booking <i data-lucide="arrow-right" class="size-4 shrink-0" aria-hidden="true"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <div class="bg-mint">
+        <section class="section">
+          <div class="shell grid items-start gap-10 lg:grid-cols-2">
+            <div data-aos="fade-up">
+              <h2 class="h2">Questions are part of the journey</h2>
+              <p class="mt-4 max-w-md">If yours is not here, <a class="link" href="pages/contact.html">write to us</a>.</p>
+              <div class="relative mt-8">
+                <img
+                  data-photo
+                  src="https://images.pexels.com/photos/6255881/pexels-photo-6255881.jpeg?auto=compress&cs=tinysrgb&w=900"
+                  alt="Two women talking on a sofa"
+                  loading="lazy"
+                  class="object-cover aspect-[16/11] w-full rounded-box"
+                />
+                <div class="absolute -bottom-5 end-4 flex items-center gap-3 rounded-box bg-white p-4 text-body shadow-xl shadow-ink/15">
+                  <span class="grid size-11 place-items-center rounded-box bg-apricot text-ink"
+                    ><i data-lucide="phone" class="size-5 shrink-0" aria-hidden="true"></i></span
+                  ><span
+                    ><span class="block text-xs">Talk to our team</span><span class="block font-bold text-ink">+880 0000-000000</span></span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="hs-accordion-group space-y-3">
+              <div class="hs-accordion card" id="q0">
+                <h3>
+                  <button
+                    type="button"
+                    class="hs-accordion-toggle flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-start font-semibold"
+                    aria-expanded="false"
+                    aria-controls="q0a"
+                  >
+                    Is what I say kept private?<span class="hs-accordion-active:rotate-45 transition"
+                      ><i data-lucide="plus" class="size-5 shrink-0" aria-hidden="true"></i
+                    ></span>
+                  </button>
+                </h3>
+                <div id="q0a" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region">
+                  <p class="px-5 pb-5 text-sm">
+                    Yes. Sessions are confidential. The exception is when there is a serious risk to your safety or someone else’s, or the
+                    law requires disclosure. Your therapist explains this in the first session.
+                  </p>
+                </div>
+              </div>
+              <div class="hs-accordion card" id="q1">
+                <h3>
+                  <button
+                    type="button"
+                    class="hs-accordion-toggle flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-start font-semibold"
+                    aria-expanded="false"
+                    aria-controls="q1a"
+                  >
+                    How do I know if I need therapy?<span class="hs-accordion-active:rotate-45 transition"
+                      ><i data-lucide="plus" class="size-5 shrink-0" aria-hidden="true"></i
+                    ></span>
+                  </button>
+                </h3>
+                <div id="q1a" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region">
+                  <p class="px-5 pb-5 text-sm">
+                    You do not need a diagnosis or a crisis. If something keeps troubling you or affects sleep, work or relationships,
+                    talking can help.
+                  </p>
+                </div>
+              </div>
+              <div class="hs-accordion card" id="q2">
+                <h3>
+                  <button
+                    type="button"
+                    class="hs-accordion-toggle flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-start font-semibold"
+                    aria-expanded="false"
+                    aria-controls="q2a"
+                  >
+                    Can I choose my therapist?<span class="hs-accordion-active:rotate-45 transition"
+                      ><i data-lucide="plus" class="size-5 shrink-0" aria-hidden="true"></i
+                    ></span>
+                  </button>
+                </h3>
+                <div id="q2a" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region">
+                  <p class="px-5 pb-5 text-sm">
+                    Yes. You can choose when booking, or ask us to match you. You can change later without giving a reason.
+                  </p>
+                </div>
+              </div>
+              <div class="hs-accordion card" id="q3">
+                <h3>
+                  <button
+                    type="button"
+                    class="hs-accordion-toggle flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-start font-semibold"
+                    aria-expanded="false"
+                    aria-controls="q3a"
+                  >
+                    Do you prescribe medicine?<span class="hs-accordion-active:rotate-45 transition"
+                      ><i data-lucide="plus" class="size-5 shrink-0" aria-hidden="true"></i
+                    ></span>
+                  </button>
+                </h3>
+                <div id="q3a" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region">
+                  <p class="px-5 pb-5 text-sm">
+                    No. Our therapists do not prescribe. If medicine may help, we refer you to a psychiatrist.
+                  </p>
+                </div>
+              </div>
+              <div class="hs-accordion card" id="q4">
+                <h3>
+                  <button
+                    type="button"
+                    class="hs-accordion-toggle flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-start font-semibold"
+                    aria-expanded="false"
+                    aria-controls="q4a"
+                  >
+                    Are online sessions available?<span class="hs-accordion-active:rotate-45 transition"
+                      ><i data-lucide="plus" class="size-5 shrink-0" aria-hidden="true"></i
+                    ></span>
+                  </button>
+                </h3>
+                <div id="q4a" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region">
+                  <p class="px-5 pb-5 text-sm">Yes. You can meet by video from a private place, or visit us in Dhanmondi.</p>
+                </div>
+              </div>
+              <div class="hs-accordion card" id="q5">
+                <h3>
+                  <button
+                    type="button"
+                    class="hs-accordion-toggle flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-start font-semibold"
+                    aria-expanded="false"
+                    aria-controls="q5a"
+                  >
+                    What if I need to cancel?<span class="hs-accordion-active:rotate-45 transition"
+                      ><i data-lucide="plus" class="size-5 shrink-0" aria-hidden="true"></i
+                    ></span>
+                  </button>
+                </h3>
+                <div id="q5a" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region">
+                  <p class="px-5 pb-5 text-sm">Tell us at least 24 hours before so that someone else can use the time.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section class="section">
+        <div class="shell">
+          <div class="mx-auto mb-12 max-w-2xl text-center" data-aos="fade-up">
+            <h2 class="h2">Insights for a healthier mind</h2>
+            <p class="mt-4">Short, plain reading for everyday wellbeing.</p>
+          </div>
+          <div class="grid gap-5 lg:grid-cols-2">
+            <a
+              href="pages/article-sleep.html"
+              class="group relative isolate flex min-h-[26rem] flex-col justify-end overflow-hidden rounded-box bg-ink p-7 text-white"
+              data-aos="fade-up"
+              ><img
+                data-photo
+                src="https://images.pexels.com/photos/6968443/pexels-photo-6968443.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt=""
+                loading="lazy"
+                class="object-cover absolute inset-0 -z-10 h-full w-full transition duration-700 group-hover:scale-105"
+              /><span class="absolute inset-0 -z-10 bg-linear-to-t from-ink via-ink/50 to-transparent"></span
+              ><span class="w-fit rounded-box bg-apricot px-3 py-1 text-xs font-bold text-ink">Sleep</span
+              ><span class="mt-3 text-2xl font-bold">When your mind will not let you sleep</span
+              ><span class="mt-2 text-white/80">Small changes to the last hour of the day that make rest more likely.</span></a
+            >
+            <div class="grid gap-5">
+              <a href="pages/article-friend.html" class="card group grid overflow-hidden sm:grid-cols-[2fr_3fr]" data-aos="fade-up"
+                ><img
+                  data-photo
+                  src="https://images.pexels.com/photos/6255881/pexels-photo-6255881.jpeg?auto=compress&cs=tinysrgb&w=500"
+                  alt=""
+                  loading="lazy"
+                  class="object-cover h-full min-h-44 w-full"
+                /><span class="block self-center p-6"
+                  ><span class="text-xs font-bold text-sage">Relationships</span
+                  ><span class="mt-2 block text-lg font-bold text-ink group-hover:underline">How to support a friend who is struggling</span
+                  ><span class="mt-2 block text-sm">You do not need perfect words. Listening well already helps.</span></span
+                ></a
+              ><a href="pages/article-stress.html" class="card group grid overflow-hidden sm:grid-cols-[2fr_3fr]" data-aos="fade-up"
+                ><img
+                  data-photo
+                  src="https://images.pexels.com/photos/39030275/pexels-photo-39030275.jpeg?auto=compress&cs=tinysrgb&w=500"
+                  alt=""
+                  loading="lazy"
+                  class="object-cover h-full min-h-44 w-full"
+                /><span class="block self-center p-6"
+                  ><span class="text-xs font-bold text-sage">Anxiety</span
+                  ><span class="mt-2 block text-lg font-bold text-ink group-hover:underline"
+                    >Stress or anxiety? Noticing the difference</span
+                  ><span class="mt-2 block text-sm">Both can feel alike in the body. The pattern over time tells you more.</span></span
+                ></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="cta relative z-10 -mb-24 px-3">
+        <div class="shell !px-0">
+          <div class="grid overflow-hidden rounded-box bg-sage shadow-2xl shadow-ink/20 md:grid-cols-[1fr_1.3fr]">
+            <div class="relative min-h-64">
+              <img
+                data-photo
+                src="https://images.pexels.com/photos/9065249/pexels-photo-9065249.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="A counselling conversation"
+                loading="lazy"
+                class="object-cover absolute inset-0 h-full w-full"
+              />
+            </div>
+            <div class="p-8 text-white sm:p-12">
+              <h2 class="h2 !text-white">Take a moment for yourself</h2>
+              <p class="mt-4 max-w-md text-white/85">Tell us a little about what you need. We will suggest a therapist and a time.</p>
+              <div class="mt-7 flex flex-wrap gap-3">
+                <a href="pages/book.html" class="btn-light">Book a session</a
+                ><a href="pages/calm-tools.html" class="btn border border-white/50 text-white hover:bg-white/10">Try calm tools</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-ink pt-40 pb-8 text-white/70">
+      <div class="shell">
+        <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
+          <div>
+            <a href="index.html" class="wordmark text-white" aria-label="Nirbhar home"
+              ><span aria-hidden="true">n<span class="wm-i">ı</span>rbhar</span></a
+            >
+            <p class="mt-4 max-w-xs text-sm">Counselling for individuals, couples and families, in Dhaka and online.</p>
+            <div class="mt-5 flex gap-2">
+              <a href="#" class="grid size-10 place-items-center rounded-box bg-white/10 text-white hover:bg-sage" aria-label="facebook"
+                ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a
+              ><a href="#" class="grid size-10 place-items-center rounded-box bg-white/10 text-white hover:bg-sage" aria-label="instagram"
+                ><i class="fa-brands fa-instagram" aria-hidden="true"></i></a
+              ><a href="#" class="grid size-10 place-items-center rounded-box bg-white/10 text-white hover:bg-sage" aria-label="linkedin"
+                ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a
+              ><a href="#" class="grid size-10 place-items-center rounded-box bg-white/10 text-white hover:bg-sage" aria-label="youtube"
+                ><i class="fa-brands fa-youtube" aria-hidden="true"></i
+              ></a>
+            </div>
+          </div>
+          <div>
+            <h2 class="!text-white font-bold">Quick links</h2>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li><a class="hover:text-white" href="pages/about.html">About us</a></li>
+              <li><a class="hover:text-white" href="pages/therapists.html">Therapists</a></li>
+              <li><a class="hover:text-white" href="pages/fees.html">Fees</a></li>
+              <li><a class="hover:text-white" href="pages/calm-tools.html">Calm tools</a></li>
+              <li><a class="hover:text-white" href="pages/faq.html">Questions</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="!text-white font-bold">Services</h2>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li><a class="hover:text-white" href="pages/service-individual.html">Individual therapy</a></li>
+              <li><a class="hover:text-white" href="pages/service-couples.html">Couples counselling</a></li>
+              <li><a class="hover:text-white" href="pages/service-family.html">Family therapy</a></li>
+              <li><a class="hover:text-white" href="pages/service-teen.html">Teen counselling</a></li>
+              <li><a class="hover:text-white" href="pages/service-workplace.html">Workplace wellbeing</a></li>
+              <li><a class="hover:text-white" href="pages/service-group.html">Support groups</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="!text-white font-bold">Contact</h2>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="flex gap-3"><i data-lucide="map-pin" class="size-5 shrink-0" aria-hidden="true"></i>Road 7, Dhanmondi, Dhaka</li>
+              <li class="flex gap-3"><i data-lucide="phone" class="size-5 shrink-0" aria-hidden="true"></i>+880 0000-000000</li>
+              <li class="flex gap-3">
+                <i data-lucide="mail" class="size-5 shrink-0" aria-hidden="true"></i><span class="break-all">hello@nirbhar.example</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="mt-10 rounded-box bg-white/5 p-4 text-sm">
+          We are not an emergency service. In immediate danger call <a class="font-bold text-white underline" href="tel:999">999</a>. Kaan
+          Pete Roi offers emotional support on <a class="font-bold text-white underline" href="tel:09612119911">09612-119911</a>, 3 pm to 3
+          am. <a class="underline" href="pages/get-help.html">More help</a>
+        </p>
+        <div class="mt-8 flex flex-wrap justify-between gap-3 border-t border-white/10 pt-6 text-sm">
+          <p>© 2026 Nirbhar</p>
+          <p class="flex gap-4">
+            <a href="pages/privacy.html">Privacy</a><a href="pages/terms.html">Terms</a><a href="pages/credits.html">Photo credits</a>
+          </p>
+          <p>Design and developed by <a href="#" class="font-semibold text-white">WT Genious</a></p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@1.95.0/dist/umd/lucide.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.5.0/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="assets/js/preline.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
